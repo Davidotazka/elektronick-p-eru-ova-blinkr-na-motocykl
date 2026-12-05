@@ -1962,171 +1962,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:1N53xxB"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "1N53xxB"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_THT:D_DO-201_P15.24mm_Horizontal"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/1n5345b.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "5000mW Zener Diode, DO-201"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "zener diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*DO?201*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "1N53xxB_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "1N53xxB_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Diode_Bridge:B380C1500G"
 			(pin_names
 				(offset 0)
@@ -3041,6 +2876,163 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Regulator_Linear:LM7812_TO220"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM7812_TO220"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.cn/PowerSolutions/document/MC7800-D.PDF"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Positive 1A 35V Linear Regulator, Fixed Output 12V, TO-220"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Voltage Regulator 1A Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?220*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM7812_TO220_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM7812_TO220_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Switching:MC34063AP"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3529,249 +3521,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:BD135"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BD135"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-126-3_Vertical"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/DATASHEET/CD00001225.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "1.5A Ic, 45V Vce, Low Voltage Transistor, TO-126"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "NPN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=E 2=C 3=B"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Low Voltage Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO?126*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BD135_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BD135_1_1"
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:IRF4905"
 			(pin_names
 				(hide yes)
@@ -4088,22 +3837,22 @@
 		)
 	)
 	(junction
+		(at 160.02 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07bfd0ae-f43e-4353-b6ea-80c2c550ce9b")
+	)
+	(junction
 		(at 205.74 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "088b9c1f-7cad-4a9d-8241-b458e7672e9a")
 	)
 	(junction
-		(at 125.73 58.42)
+		(at 160.02 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "09282a36-6bf0-4ae0-a58c-1043db441fe8")
-	)
-	(junction
-		(at 147.32 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a30fc9d-c069-40a6-af3b-8ee889b9237c")
+		(uuid "151f540c-7d94-4410-a416-2c88c7f0e08f")
 	)
 	(junction
 		(at 110.49 86.36)
@@ -4112,58 +3861,46 @@
 		(uuid "1b26b9ae-5b90-419b-b900-b8200550f3e9")
 	)
 	(junction
-		(at 105.41 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e05b688-4cd4-4bdd-8158-c81167235eeb")
-	)
-	(junction
 		(at 107.95 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "202eba73-e67c-442d-aac0-78129116d246")
 	)
 	(junction
-		(at 135.89 50.8)
+		(at 123.19 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "244ba0a7-8bc1-45f9-8d95-1fe4bfcc34c8")
+		(uuid "216ae738-6116-49da-8e50-ecf96be64181")
 	)
 	(junction
-		(at 147.32 66.04)
+		(at 114.3 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2ed383ff-d115-4d6b-8fe4-740d350af4e7")
-	)
-	(junction
-		(at 125.73 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "351162c6-15eb-47fa-bf7d-420b0101a1e2")
+		(uuid "269cc9c1-3e6f-4174-bdca-ea5912138537")
 	)
 	(junction
 		(at 82.55 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "35bf8cca-3da1-4860-ba83-8dfd17ffb269")
+		(uuid "360c7ab9-de58-4a2f-8444-1f283d167796")
+	)
+	(junction
+		(at 134.62 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38055d3c-eb26-4366-adc2-3a359965d1ed")
 	)
 	(junction
 		(at 102.87 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "515c5cd9-7de9-4fc7-98b9-c6118401f618")
+		(uuid "39fe626c-8f5d-4b94-8a71-0d9946ee89d3")
 	)
 	(junction
-		(at 187.96 38.1)
+		(at 109.22 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "59580013-7389-496b-bb98-e78e230e3c13")
-	)
-	(junction
-		(at 82.55 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ebfde9b-c846-427a-bb08-5ba59f7c53c6")
+		(uuid "3e681e1f-1056-49a6-8764-5b34c8e9e1da")
 	)
 	(junction
 		(at 123.19 83.82)
@@ -4172,22 +3909,22 @@
 		(uuid "63af14f2-2612-42b0-9ab7-3476df328497")
 	)
 	(junction
+		(at 118.11 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6902e98d-c5ea-49d9-b0b0-2d1aa9208e9a")
+	)
+	(junction
 		(at 102.87 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cd1435a-8f38-4db4-a5ad-688ed5a18d35")
 	)
 	(junction
-		(at 116.84 74.93)
+		(at 124.46 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "73c36f37-b8c1-4e85-a44c-23967b9344d4")
-	)
-	(junction
-		(at 118.11 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79b07dc4-2ecc-4788-9646-8a5c4ea8650c")
+		(uuid "784a08da-85fe-4dd6-8f47-ea64e312bdd6")
 	)
 	(junction
 		(at 120.65 116.84)
@@ -4208,10 +3945,10 @@
 		(uuid "84479885-3c78-49cc-931d-a92841f42e77")
 	)
 	(junction
-		(at 124.46 74.93)
+		(at 134.62 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8903a96e-f1fd-4024-9e35-b686b20c9d6a")
+		(uuid "8a4ef474-a1a6-4ca8-8ae1-28fc40d4b3bc")
 	)
 	(junction
 		(at 200.66 148.59)
@@ -4220,28 +3957,28 @@
 		(uuid "8f45e558-f746-40c9-a466-a3b08909ba34")
 	)
 	(junction
-		(at 135.89 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "93802b64-59ae-452b-b64b-1e1aaadd59ea")
-	)
-	(junction
-		(at 116.84 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a96d529-de85-45cf-b3d5-8214e00db56d")
-	)
-	(junction
 		(at 240.03 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bb20cf0-a4ca-4a51-aaf5-7085f66b4a3f")
 	)
 	(junction
-		(at 162.56 54.61)
+		(at 180.34 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a0d40ef6-2d70-45eb-88fa-9b8027e335c4")
+		(uuid "9e0136f1-4e01-4f7e-84e6-22312f046218")
+	)
+	(junction
+		(at 114.3 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e67d8e8-4220-4775-aa1f-24677c3e5b47")
+	)
+	(junction
+		(at 110.49 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3cae5b0-b103-49b6-896e-dda909cc5bd1")
 	)
 	(junction
 		(at 205.74 38.1)
@@ -4256,28 +3993,10 @@
 		(uuid "a59dbcf8-8645-4e8b-b315-c6b8619568e9")
 	)
 	(junction
-		(at 123.19 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8bc54e4-ca08-4c9a-8286-6fbde6631922")
-	)
-	(junction
 		(at 116.84 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0564d2b-bf7c-4008-9682-680cd1108a1e")
-	)
-	(junction
-		(at 162.56 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c18ebc70-cb2d-4d47-85c8-0ec36ce00ee9")
-	)
-	(junction
-		(at 105.41 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf70cb74-fbd6-420b-8cca-b47692ef0eaa")
 	)
 	(junction
 		(at 240.03 81.28)
@@ -4286,34 +4005,34 @@
 		(uuid "d2eb1757-fa20-49fe-933c-b8f0f4d2dda5")
 	)
 	(junction
-		(at 110.49 125.73)
+		(at 120.65 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e9c7c5d3-9e1e-408e-92fe-fc24238e6063")
+		(uuid "d726c335-1a56-4115-8846-812cf2817932")
 	)
 	(junction
-		(at 162.56 58.42)
+		(at 146.05 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "eb5e1833-e2f1-4d40-a0e0-fa516469c49f")
+		(uuid "d7d7c1f9-e525-452a-b110-79402af39935")
+	)
+	(junction
+		(at 116.84 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e58473e5-5a0f-49f1-80ee-4400af298d49")
+	)
+	(junction
+		(at 154.94 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7532b8b-cfc0-48ee-b6f5-86ac9df7c2da")
 	)
 	(junction
 		(at 116.84 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f363f877-72cc-4456-b355-9478f81c9032")
-	)
-	(junction
-		(at 135.89 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6fcb955-6369-4f20-afc4-66c7d3e7b95f")
-	)
-	(junction
-		(at 173.99 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc302526-3a67-406a-ae1a-8c9be04a0091")
 	)
 	(wire
 		(pts
@@ -4327,13 +4046,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 66.04) (xy 187.96 64.77)
+			(xy 160.02 36.83) (xy 160.02 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07c57aa5-fe11-4b75-98ea-56b1722c3fb0")
+		(uuid "045e1e2c-f1ab-491e-a337-842d1f72b635")
 	)
 	(wire
 		(pts
@@ -4377,6 +4096,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 52.07) (xy 160.02 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f06ac22-ed79-4e53-9027-e528ca213baf")
+	)
+	(wire
+		(pts
 			(xy 64.77 46.99) (xy 60.96 46.99)
 		)
 		(stroke
@@ -4397,16 +4126,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 38.1) (xy 187.96 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1265cada-8c98-4dbd-87ab-62d1d52d7dd0")
-	)
-	(wire
-		(pts
 			(xy 240.03 81.28) (xy 240.03 148.59)
 		)
 		(stroke
@@ -4417,33 +4136,13 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 58.42) (xy 147.32 59.69)
+			(xy 124.46 74.93) (xy 124.46 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "13010a81-aaea-4cf0-8962-cc96dbfd01ba")
-	)
-	(wire
-		(pts
-			(xy 82.55 66.04) (xy 105.41 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13d86cdb-891b-4367-a9d3-25d2a29e2e14")
-	)
-	(wire
-		(pts
-			(xy 105.41 66.04) (xy 125.73 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13ebc589-15f4-41d1-b08f-f95e4f7c286c")
+		(uuid "1347084c-cd2b-4011-b9c7-e4fd22cc3a4c")
 	)
 	(wire
 		(pts
@@ -4477,16 +4176,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 66.04) (xy 162.56 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1821cb4e-aef3-45db-8880-ae483599c09c")
-	)
-	(wire
-		(pts
 			(xy 240.03 81.28) (xy 262.89 81.28)
 		)
 		(stroke
@@ -4494,6 +4183,16 @@
 			(type default)
 		)
 		(uuid "1861798b-6513-4df6-91f6-2a3369ce982f")
+	)
+	(wire
+		(pts
+			(xy 118.11 81.28) (xy 118.11 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a784135-0d6f-4166-8a29-817969a4f456")
 	)
 	(wire
 		(pts
@@ -4577,26 +4276,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 43.18) (xy 140.97 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2758ab4d-b89a-42b7-9c1c-c903580dbd42")
-	)
-	(wire
-		(pts
-			(xy 125.73 58.42) (xy 162.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2805d545-fcde-40b7-a184-1ebb6e562904")
-	)
-	(wire
-		(pts
 			(xy 60.96 66.04) (xy 82.55 66.04)
 		)
 		(stroke
@@ -4614,6 +4293,16 @@
 			(type default)
 		)
 		(uuid "28d25294-11ec-44f6-a3c5-57122645d023")
+	)
+	(wire
+		(pts
+			(xy 82.55 66.04) (xy 109.22 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28e55446-3785-4607-9bdf-eb7076cc680a")
 	)
 	(wire
 		(pts
@@ -4657,23 +4346,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 54.61) (xy 162.56 54.61)
+			(xy 142.24 36.83) (xy 146.05 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "35aa14cc-4e32-4baf-8a84-18a0691dd402")
+		(uuid "362258de-0f96-49bf-929e-508aa9817731")
 	)
 	(wire
 		(pts
-			(xy 129.54 50.8) (xy 135.89 50.8)
+			(xy 180.34 36.83) (xy 180.34 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "394ea92c-08e8-4038-b151-b504cd836adc")
+		(uuid "37a2b108-5259-4a08-a5a1-6ebb4f1b2d8f")
 	)
 	(wire
 		(pts
@@ -4704,6 +4393,16 @@
 			(type default)
 		)
 		(uuid "3bffb53d-61dd-4986-b962-85c648c14e86")
+	)
+	(wire
+		(pts
+			(xy 134.62 44.45) (xy 146.05 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d470390-1c3e-40c8-a617-792466b62143")
 	)
 	(wire
 		(pts
@@ -4767,16 +4466,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 64.77) (xy 147.32 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "434d5d14-7072-4dcc-a15b-afc7110a3540")
-	)
-	(wire
-		(pts
 			(xy 110.49 86.36) (xy 118.11 86.36)
 		)
 		(stroke
@@ -4784,26 +4473,6 @@
 			(type default)
 		)
 		(uuid "4416833a-6f3f-4bd0-aa63-66e506e9ac1f")
-	)
-	(wire
-		(pts
-			(xy 123.19 81.28) (xy 123.19 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45c6345b-9221-4aa5-b0de-f51e42fa6dd4")
-	)
-	(wire
-		(pts
-			(xy 135.89 36.83) (xy 135.89 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "467e1709-f451-4a70-bd2d-2d60a1c4ef34")
 	)
 	(wire
 		(pts
@@ -4817,16 +4486,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 74.93) (xy 124.46 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4af26d6f-40fa-4c5d-8c97-c11353bbbfac")
-	)
-	(wire
-		(pts
 			(xy 170.18 71.12) (xy 170.18 73.66)
 		)
 		(stroke
@@ -4837,16 +4496,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 66.04) (xy 82.55 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b6e6c41-2a6a-4548-96d1-96c3192eb9e5")
-	)
-	(wire
-		(pts
 			(xy 107.95 134.62) (xy 109.22 134.62)
 		)
 		(stroke
@@ -4854,16 +4503,6 @@
 			(type default)
 		)
 		(uuid "4bc3dfbc-694a-4e9a-b941-8b259c7d79d1")
-	)
-	(wire
-		(pts
-			(xy 173.99 36.83) (xy 187.96 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c7c7208-003f-4646-b9f2-25f8926a7b0b")
 	)
 	(wire
 		(pts
@@ -4897,16 +4536,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 54.61) (xy 162.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53572833-fc1f-4408-886b-56fa9f9de066")
-	)
-	(wire
-		(pts
 			(xy 118.11 116.84) (xy 115.57 116.84)
 		)
 		(stroke
@@ -4917,13 +4546,23 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 68.58) (xy 125.73 68.58)
+			(xy 134.62 66.04) (xy 160.02 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "568482c4-21b7-42c4-8e01-22aa313cc4dd")
+		(uuid "55e73675-4fa3-4ae6-bd22-64a1d36fc766")
+	)
+	(wire
+		(pts
+			(xy 109.22 74.93) (xy 109.22 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56710ead-4cf3-4f01-aaf4-bf9badb8c1dc")
 	)
 	(wire
 		(pts
@@ -4947,16 +4586,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 36.83) (xy 173.99 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "586fffbc-3657-4b10-8021-260628e563e3")
-	)
-	(wire
-		(pts
 			(xy 118.11 116.84) (xy 120.65 116.84)
 		)
 		(stroke
@@ -4967,13 +4596,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 36.83) (xy 157.48 36.83)
+			(xy 180.34 66.04) (xy 180.34 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5a1012b4-94fc-4119-8b0f-7aaa1c507d19")
+		(uuid "58bfa8b4-b2de-4ef1-bb1e-d5b3cb0b92dd")
 	)
 	(wire
 		(pts
@@ -5027,6 +4656,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 36.83) (xy 154.94 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621e8b5f-3f42-4cf8-b829-f9655fc67b19")
+	)
+	(wire
+		(pts
 			(xy 106.68 134.62) (xy 107.95 134.62)
 		)
 		(stroke
@@ -5057,6 +4696,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 76.2) (xy 116.84 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "626278d9-e8dd-4b46-b1f6-0cee421d4432")
+	)
+	(wire
+		(pts
 			(xy 115.57 115.57) (xy 115.57 116.84)
 		)
 		(stroke
@@ -5067,23 +4716,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 66.04) (xy 147.32 66.04)
+			(xy 120.65 36.83) (xy 127 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "686dd418-1a49-49d7-b9d2-5882621153ba")
-	)
-	(wire
-		(pts
-			(xy 173.99 36.83) (xy 173.99 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c6a35e4-6cef-449c-b9ec-f9192708cd38")
+		(uuid "6b911d31-f02c-46ad-9c50-9bf99dcad9b3")
 	)
 	(wire
 		(pts
@@ -5094,16 +4733,6 @@
 			(type default)
 		)
 		(uuid "6d9f48f5-363d-4154-aa08-e22d17cd6f82")
-	)
-	(wire
-		(pts
-			(xy 162.56 44.45) (xy 162.56 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f898614-26a4-4635-afd4-e9bbdc90c2e7")
 	)
 	(wire
 		(pts
@@ -5147,23 +4776,23 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 68.58) (xy 125.73 74.93)
+			(xy 114.3 66.04) (xy 134.62 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c78c62e-82cd-452f-88fb-e05d8ee64871")
+		(uuid "79f3fa93-928f-4345-81e0-0b3150046f33")
 	)
 	(wire
 		(pts
-			(xy 162.56 66.04) (xy 187.96 66.04)
+			(xy 114.3 36.83) (xy 114.3 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7cf2c747-3948-484f-983a-baf5aa233e37")
+		(uuid "7be5ba95-19c7-4e06-8223-b7d9fb0f97fa")
 	)
 	(wire
 		(pts
@@ -5187,13 +4816,23 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 46.99) (xy 105.41 58.42)
+			(xy 120.65 36.83) (xy 120.65 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88754d8c-91b1-4216-aa5d-bb531a55e327")
+		(uuid "86113745-9128-4e1f-a01e-a9834b443bd7")
+	)
+	(wire
+		(pts
+			(xy 160.02 66.04) (xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a092343-0753-440e-b718-b78a120d4608")
 	)
 	(wire
 		(pts
@@ -5204,36 +4843,6 @@
 			(type default)
 		)
 		(uuid "8c208214-0343-44aa-96df-703b13c08dd7")
-	)
-	(wire
-		(pts
-			(xy 135.89 50.8) (xy 140.97 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e113014-5b5d-460f-900c-e4e1854cbc16")
-	)
-	(wire
-		(pts
-			(xy 116.84 58.42) (xy 125.73 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e850b2a-4828-4ce8-bed4-2ce2cf5c2b0b")
-	)
-	(wire
-		(pts
-			(xy 125.73 74.93) (xy 124.46 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9071312a-34fa-46d3-ae9a-f399ed1c9c89")
 	)
 	(wire
 		(pts
@@ -5277,16 +4886,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 81.28) (xy 118.11 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a4c8d94-a934-4537-86ec-d47a9e1dfd12")
-	)
-	(wire
-		(pts
 			(xy 102.87 125.73) (xy 99.06 125.73)
 		)
 		(stroke
@@ -5307,13 +4906,13 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 36.83) (xy 135.89 36.83)
+			(xy 154.94 36.83) (xy 160.02 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a323f816-9784-4486-8d68-36cd79cf90f0")
+		(uuid "a3030a1f-34e6-4e10-93b1-655503e1821c")
 	)
 	(wire
 		(pts
@@ -5357,17 +4956,37 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 43.18) (xy 135.89 43.18)
+			(xy 138.43 74.93) (xy 138.43 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "afb6b661-f490-4b6b-b368-65447a7ced9e")
+		(uuid "ace21a50-962d-4d46-b311-0eeb01d11c67")
 	)
 	(wire
 		(pts
-			(xy 82.55 74.93) (xy 82.55 148.59)
+			(xy 109.22 66.04) (xy 114.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af9887cf-41fa-40ea-bc50-69b1303172ec")
+	)
+	(wire
+		(pts
+			(xy 120.65 44.45) (xy 134.62 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b427d4ea-b483-40b9-9580-4f3ad3a3f42f")
+	)
+	(wire
+		(pts
+			(xy 82.55 66.04) (xy 82.55 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5437,13 +5056,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 50.8) (xy 135.89 54.61)
+			(xy 180.34 36.83) (xy 187.96 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cf46ec70-95fd-4630-ba15-eda726e49ff8")
+		(uuid "cfbea982-112d-447b-9e47-74a038f18608")
 	)
 	(wire
 		(pts
@@ -5454,6 +5073,36 @@
 			(type default)
 		)
 		(uuid "d0f95d19-5c62-4ae4-af79-55c7356459f0")
+	)
+	(wire
+		(pts
+			(xy 154.94 60.96) (xy 154.94 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3c62d74-b34e-4c37-bc99-b975b30db954")
+	)
+	(wire
+		(pts
+			(xy 124.46 81.28) (xy 123.19 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3dc0360-5dd2-41ff-9ec1-ac54889a0607")
+	)
+	(wire
+		(pts
+			(xy 124.46 74.93) (xy 138.43 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d43165d6-8772-49ce-8f6c-6b6462711265")
 	)
 	(wire
 		(pts
@@ -5477,6 +5126,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 36.83) (xy 180.34 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db1266b5-5405-4334-b547-1aa6d801bfe4")
+	)
+	(wire
+		(pts
 			(xy 102.87 105.41) (xy 102.87 125.73)
 		)
 		(stroke
@@ -5497,43 +5156,33 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 36.83) (xy 116.84 58.42)
+			(xy 146.05 36.83) (xy 146.05 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e43f778b-a8a5-429e-bf99-399aa1a7b41c")
+		(uuid "e4d2dc5e-8f82-470a-8cda-0452785b1718")
 	)
 	(wire
 		(pts
-			(xy 118.11 74.93) (xy 116.84 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e61a0e0c-19d3-457c-923a-cb67cceb5e2e")
-	)
-	(wire
-		(pts
-			(xy 82.55 74.93) (xy 116.84 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7b840bb-eba8-4c3c-b5f7-5869595e9ead")
-	)
-	(wire
-		(pts
-			(xy 105.41 36.83) (xy 116.84 36.83)
+			(xy 105.41 36.83) (xy 114.3 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e83b8aaa-281c-4030-af8c-d64ffcded781")
+	)
+	(wire
+		(pts
+			(xy 134.62 44.45) (xy 134.62 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eab0b1a5-8f27-41a0-b1f1-9f522968c8a8")
 	)
 	(wire
 		(pts
@@ -5544,6 +5193,46 @@
 			(type default)
 		)
 		(uuid "ede05caf-5a96-4f5f-b1a5-fa4853389c39")
+	)
+	(wire
+		(pts
+			(xy 109.22 74.93) (xy 116.84 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1cccbe6-6fde-4bdb-8e39-9486265ec12a")
+	)
+	(wire
+		(pts
+			(xy 138.43 60.96) (xy 154.94 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f262fc7d-69dc-4420-9531-7a2a9a2337d3")
+	)
+	(wire
+		(pts
+			(xy 114.3 36.83) (xy 120.65 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3199cbf-45a4-4a36-a994-fe6bdd345215")
+	)
+	(wire
+		(pts
+			(xy 114.3 53.34) (xy 114.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c37198-00d9-4107-8f15-4d59bddd6c04")
 	)
 	(wire
 		(pts
@@ -5565,6 +5254,16 @@
 		)
 		(uuid "fe2c223e-eef1-4e0a-a433-c67ad2cae18b")
 	)
+	(wire
+		(pts
+			(xy 118.11 76.2) (xy 116.84 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe5bbf92-88cf-45a2-9e25-eb465ba851eb")
+	)
 	(symbol
 		(lib_id "Transistor_BJT:BC547")
 		(at 198.12 111.76 0)
@@ -5577,7 +5276,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0621fe76-30fd-495e-9a57-cb6c09e5d1eb")
-		(property "Reference" "Q3"
+		(property "Reference" "Q2"
 			(at 203.2 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5669,7 +5368,259 @@
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "Q3")
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:IRF4905")
+		(at 217.17 68.58 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b084110-02b6-4121-a395-6c8ee9ea21ce")
+		(property "Reference" "Q1"
+			(at 223.52 69.8501 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRF4905"
+			(at 223.52 67.3101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 222.25 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+			(at 222.25 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+			(at 217.17 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "028a434a-71bf-4f30-8e1a-128186b811f9")
+		)
+		(pin "2"
+			(uuid "3dcf4f32-ef1c-414a-8d0a-022a8905a259")
+		)
+		(pin "1"
+			(uuid "4ca4d162-6e6b-4ed6-ab77-9630aa14e959")
+		)
+		(instances
+			(project "přerušovač blinkrů2"
+				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 180.34 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0dcc22bd-eb22-4904-8409-c1c217cdbc1e")
+		(property "Reference" "C9"
+			(at 184.15 46.1009 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF/50V"
+			(at 184.15 48.6409 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P3.50mm"
+			(at 181.3052 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 180.34 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0fd17a1c-b054-4563-bb9d-40f452d5fe18")
+		)
+		(pin "1"
+			(uuid "c01adea8-f544-4369-b7d0-69dfef6d78d5")
+		)
+		(instances
+			(project "přerušovač blinkrů2"
+				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 146.05 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ec34202-7375-4585-868c-3a781aab1043")
+		(property "Reference" "C3"
+			(at 148.59 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 148.59 43.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P5.00mm"
+			(at 146.05 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 146.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7bdc8ac0-1f5e-4c0c-bd5a-09957e48e226")
+		)
+		(pin "1"
+			(uuid "2a3e0bfb-58f2-4996-b7e4-e75c014b4f80")
+		)
+		(instances
+			(project "přerušovač blinkrů2"
+				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -5709,7 +5660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Radial_D12.5mm_P7.00mm_Fastron_09HCP"
+		(property "Footprint" "Inductor_THT:L_Radial_D12.0mm_P5.00mm_Neosid_SD12k_style2"
 			(at 110.49 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5752,88 +5703,6 @@
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
 					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 135.89 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e2f4fd1-b0bb-4987-aa64-71dc8e81b71c")
-		(property "Reference" "R2"
-			(at 138.43 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "56Ω/0,75W"
-			(at 138.43 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 134.112 46.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 135.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e9e26e3-811d-4404-ac86-facb020642d8")
-		)
-		(pin "2"
-			(uuid "40e1023a-6372-460b-ab84-0d779530380c")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -6173,88 +6042,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5db70748-d4e6-43fa-8dfb-aab25b09ed1a")
-		(property "Reference" "R1"
-			(at 132.08 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "56Ω/0,75W"
-			(at 132.08 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 127.762 46.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 129.54 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38000e7e-15e2-4f97-98fc-a4b84f71cf4e")
-		)
-		(pin "2"
-			(uuid "9ef662f6-ba92-4d49-993e-7a992955d283")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 240.03 77.47 180)
 		(unit 1)
 		(body_style 1)
@@ -6410,6 +6197,88 @@
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 160.02 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71eb1071-56a9-4b7f-bcd7-4504656628ce")
+		(property "Reference" "C4"
+			(at 163.83 46.1009 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF/35V"
+			(at 163.83 48.6409 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 160.9852 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 160.02 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c9ae8dca-132e-487d-9b03-5822cb9b03c4")
+		)
+		(pin "1"
+			(uuid "09d473d5-0bb3-4488-8cc8-01f2ad18a6a1")
+		)
+		(instances
+			(project "přerušovač blinkrů2"
+				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6577,7 +6446,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 125.73 62.23 0)
+		(at 114.3 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6587,8 +6456,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7739d3b7-f01c-4966-a6fe-38a8036edb5e")
-		(property "Reference" "C2"
-			(at 129.54 60.0709 0)
+		(property "Reference" "C1"
+			(at 118.11 47.3709 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6599,7 +6468,7 @@
 			)
 		)
 		(property "Value" "1000uF/35V"
-			(at 129.54 62.6109 0)
+			(at 118.11 49.9109 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6610,7 +6479,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 126.6952 66.04 0)
+			(at 115.2652 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 62.23 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6632,7 +6501,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 125.73 62.23 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6651,7 +6520,7 @@
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "C2")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -6836,7 +6705,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "953ad652-04fa-4385-8450-0ceeb763d4fe")
-		(property "Reference" "R8"
+		(property "Reference" "R1"
 			(at 125.73 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6900,7 +6769,7 @@
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "R8")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6981,176 +6850,6 @@
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 105.41 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "980a1bb0-1830-4d79-8d5a-22f575ca7219")
-		(property "Reference" "C1"
-			(at 109.22 60.0709 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF/63V"
-			(at 109.22 62.6109 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 106.3752 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 105.41 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "21f20132-c71d-4194-b847-a13c379490f5")
-		)
-		(pin "1"
-			(uuid "79242f84-86eb-4b42-aad8-09ec074398e9")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IRF4905")
-		(at 217.17 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9cd00f99-7278-481b-bedd-68ede3c03b16")
-		(property "Reference" "Q2"
-			(at 223.52 67.3099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IRF830"
-			(at 223.52 69.8499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 222.25 70.485 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
-			(at 222.25 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
-			(at 217.17 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4aafa37-b973-400e-ad75-b279138f301c")
-		)
-		(pin "2"
-			(uuid "89a23538-c94c-45e8-b349-00f1e3db0e89")
-		)
-		(pin "3"
-			(uuid "a0eced7f-9dec-45b7-862f-c0e5743e9cf8")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -7243,8 +6942,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 187.96 60.96 0)
+		(lib_id "Regulator_Linear:LM7812_TO220")
+		(at 134.62 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7253,31 +6952,41 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "aa2ac17d-7b5c-49f4-9f1e-d02028d76a3f")
-		(property "Reference" "C4"
-			(at 191.77 58.8009 0)
+		(uuid "a9d6b366-8059-4781-8d70-9c187faba726")
+		(property "Reference" "U2"
+			(at 134.62 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10uF/35V"
-			(at 191.77 61.3409 0)
+		(property "Value" "LM7812_TO220"
+			(at 134.62 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.80mm"
-			(at 188.9252 64.77 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 134.62 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.cn/PowerSolutions/document/MC7800-D.PDF"
+			(at 134.62 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7287,19 +6996,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 187.96 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 187.96 60.96 0)
+		(property "Description" "Positive 1A 35V Linear Regulator, Fixed Output 12V, TO-220"
+			(at 134.62 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7310,15 +7008,18 @@
 			)
 		)
 		(pin "2"
-			(uuid "5aa04eb2-fb00-4d43-91b2-67615e30394f")
+			(uuid "b2ca8557-f913-4eeb-90ff-5cb7849ee21e")
+		)
+		(pin "3"
+			(uuid "cdd5a768-318a-45e8-bacd-13b3007eca2d")
 		)
 		(pin "1"
-			(uuid "6b1e0d7b-9f79-4e23-809c-86e813e4b788")
+			(uuid "47ca9cc3-1350-4481-8a39-01101dfd03f1")
 		)
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "C4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -7408,88 +7109,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N53xxB")
-		(at 162.56 62.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1ebb9e3-37fb-4abd-bc8c-6830286ed1f4")
-		(property "Reference" "D2"
-			(at 165.1 60.9599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1N53xxB"
-			(at 165.1 63.4999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-201_P15.24mm_Horizontal"
-			(at 158.115 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/1n5345b.pdf"
-			(at 162.56 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "5000mW Zener Diode, DO-201"
-			(at 162.56 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1de34364-9ce1-4cbc-86fe-3e33fd2f71e0")
-		)
-		(pin "2"
-			(uuid "b3f6e3dc-8c10-4399-8b5a-d9a24dbf77c9")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 113.03 134.62 90)
 		(unit 1)
@@ -7501,7 +7120,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba57a604-bc10-4ddf-a13b-0c338b860e26")
-		(property "Reference" "R9"
+		(property "Reference" "R3"
 			(at 113.03 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7563,115 +7182,7 @@
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_BJT:BD135")
-		(at 162.56 39.37 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c958495a-93d7-43bb-bb0b-d1a8782a90b5")
-		(property "Reference" "Q1"
-			(at 162.56 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BD135"
-			(at 162.56 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-126-3_Vertical"
-			(at 164.465 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/DATASHEET/CD00001225.pdf"
-			(at 162.56 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "1.5A Ic, 45V Vce, Low Voltage Transistor, TO-126"
-			(at 162.56 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 162.56 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=E 2=C 3=B"
-			(at 162.56 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2a882d32-1930-400d-99fd-806fb1347efd")
-		)
-		(pin "2"
-			(uuid "a437c08e-d87e-4e50-8e13-309eea09d559")
-		)
-		(pin "3"
-			(uuid "d45f75d6-e7f4-4833-9f32-c2afc738d70f")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "Q1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -7796,7 +7307,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuseholder_Clip-5x20mm_Littelfuse_445-030_Inline_P20.50x5.20mm_D1.30mm_Horizontal"
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_445-030_Inline_P20.50x5.20mm_D1.30mm_Horizontal"
 			(at 67.31 161.798 90)
 			(hide yes)
 			(show_name no)
@@ -7839,90 +7350,6 @@
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
 					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 140.97 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d7d08233-fe88-4628-a294-f4e91dbf1e93")
-		(property "Reference" "R3"
-			(at 143.51 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "56Ω/0,75W"
-			(at 143.51 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 139.192 46.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 140.97 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f05c8f6-b926-43bb-9838-ab83540b1366")
-		)
-		(pin "2"
-			(uuid "19428a01-882c-4dc9-a8ba-8e2248bb6697")
-		)
-		(instances
-			(project "přerušovač blinkrů2"
-				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8176,7 +7603,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 147.32 62.23 0)
+		(at 120.65 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8186,8 +7613,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1fea680-e3e9-42ff-bdc7-ef6ca796a345")
-		(property "Reference" "C3"
-			(at 149.86 60.9599 0)
+		(property "Reference" "C2"
+			(at 123.19 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8198,7 +7625,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 149.86 63.4999 0)
+			(at 123.19 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8209,7 +7636,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P5.00mm"
-			(at 147.32 62.23 0)
+			(at 120.65 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8220,7 +7647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 62.23 0)
+			(at 120.65 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8231,7 +7658,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 147.32 72.39 0)
+			(at 120.65 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +7677,7 @@
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "C3")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -8432,7 +7859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa2c3b9f-6127-449b-8f05-2a5ca10fd3d2")
-		(property "Reference" "R10"
+		(property "Reference" "R2"
 			(at 102.87 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8494,7 +7921,7 @@
 		(instances
 			(project "přerušovač blinkrů2"
 				(path "/25113e58-83b5-4c9c-b657-aa4a12c77691"
-					(reference "R10")
+					(reference "R2")
 					(unit 1)
 				)
 			)
